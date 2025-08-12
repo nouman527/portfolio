@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Green Valley Organics | Farm Fresh Produce</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --primary: #3a7d44;
+      --secondary: #5b8c5a;
+      --accent: #81b29a;
+    }
+    
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+    
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), 
+                  url(green...jpg) center/cover;
+    }
+    
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+    
+    @media (max-width: 768px) {
+      .mobile-menu {
+        display: none;
+      }
+      .mobile-menu.active {
+        display: flex;
+      }
+    }
+  </style>
+</head>
+<body class="bg-gray-50">
+  <!-- Navigation -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+      <div class="flex items-center">
+        <img src="" alt="Green Valley Organics logo - green leaf icon with farm name" class="mr-2">
+        <span class="font-bold text-lg text-green-800">Green Valley Organics</span>
+      </div>
+      
+      <div class="hidden md:flex space-x-6">
+        <a href="#products" class="text-gray-700 hover:text-green-600">Products</a>
+        <a href="#about" class="text-gray-700 hover:text-green-600">Our Farm</a>
+        <a href="#contact" class="text-gray-700 hover:text-green-600">Contact</a>
+      </div>
+      
+      <button class="md:hidden" id="menu-toggle">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+    
+    <div class="mobile-menu flex-col bg-white p-4 space-y-2 md:hidden hidden" id="mobile-menu">
+      <a href="#products" class="text-gray-700 hover:text-green-600">Products</a>
+      <a href="#about" class="text-gray-700 hover:text-green-600">Our Farm</a>
+      <a href="#contact" class="text-gray-700 hover:text-green-600">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero min-h-[60vh] flex items-center justify-center text-white">
+    <div class="container mx-auto px-4 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Fresh From Our Farm To Your Table</h1>
+      <p class="text-xl mb-8 max-w-2xl mx-auto">100% organic produce grown with sustainable practices since 2005</p>
+      <a href="#products" class="bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-6 rounded-lg transition">Browse Our Season's Harvest</a>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section id="products" class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12 text-green-800">This Week's Harvest</h2>
+      
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="product-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+          <img src="images (2.jpeg" alt="Fresh organic heirloom tomatoes of various colors arranged in wooden crates" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl mb-2">Heirloom Tomatoes</h3>
+            <p class="text-gray-700 mb-4">Sweet and juicy, grown without synthetic pesticides</p>
+            <span class="text-green-600 font-bold">$4.99/lb</span>
+          </div>
+        </div>
+        
+        <div class="product-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+          <img src="image 3.jpg" alt="Crisp organic kale bunches on a rustic wooden table" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl mb-2">Organic Kale</h3>
+            <p class="text-gray-700 mb-4">Nutrient-dense and freshly harvested daily</p>
+            <span class="text-green-600 font-bold">$3.49/bunch</span>
+          </div>
+        </div>
+        
+        <div class="product-card bg-white rounded-lg overflow-hidden shadow-md transition duration-300">
+          <img src="image 4.webp" alt="Glass jars of golden raw organic honey with honeycomb background" class="w-full h-48 object-cover">
+          <div class="p-6">
+            <h3 class="font-bold text-xl mb-2">Raw Honey</h3>
+            <p class="text-gray-700 mb-4">From our own beehives, unpasteurized</p>
+            <span class="text-green-600 font-bold">$9.99/jar</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center mt-12">
+        <a href="#" class="inline-block bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-6 rounded-lg transition">View Full Product List</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col md:flex-row items-center">
+        <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+          <img src="download farming.jpeg" alt="Farmers working in green fields with mountains in background at sunset" class="rounded-lg shadow-lg">
+        </div>
+        <div class="md:w-1/2">
+          <h2 class="text-3xl font-bold mb-6 text-green-800">Our Farming Story</h2>
+          <p class="mb-4">Founded in 2005, Green Valley Organics began with just 5 acres of land and a commitment to sustainable agriculture. Today we farm over 100 acres using regenerative practices that enrich the soil and protect local ecosystems.</p>
+          <p class="mb-4">We believe in transparency - our farm is open for tours and we partner with local schools to educate the next generation about organic farming.</p>
+          <p>All our produce is Certified Organic by the USDA, and we go beyond certification by following biodynamic principles that treat the farm as a complete living system.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="py-16 bg-green-700 text-white">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-4">Join Our Community</h2>
+      <p class="mb-8 max-w-2xl mx-auto">Sign up for our weekly newsletter to get farm updates, seasonal recipes, and special offers.</p>
+      <form class="max-w-md mx-auto flex">
+        <input type="email" placeholder="Your email Address " class="flex-grow px-4 py-2 rounded-l-lg focus:outline-none text-gray-800">
+        <button type="submit" class="bg-green-900 hover:bg-green-800 px-6 py-2 rounded-r-lg font-bold">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12 text-green-800">Visit or Order</h2>
+      
+      <div class="flex flex-col md:flex-row gap-8">
+        <div class="md:w-1/2">
+          <h3 class="text-xl font-bold mb-4">Farm Stand Hours</h3>
+          <p class="mb-6">Open Thursday-Sunday 9am-5pm at our farm in Green Valley</p>
+          
+          <h3 class="text-xl font-bold mb-4">CSA Memberships</h3>
+          <p class="mb-6">Join our Community Supported Agriculture program for weekly boxes of seasonal produce.</p>
+          
+          <div class="bg-gray-100 p-6 rounded-lg">
+            <h3 class="text-xl font-bold mb-4">Contact Info</h3>
+            <p class="mb-2"><strong>Address:</strong> Rawalpindi Superior College </p>
+            <p class="mb-2"><strong>Phone:</strong> 0301001313121</p>
+            <p><strong>Email:</strong> hellogreenvalleyorganicsgmail.com</p>
+          </div>
+        </div>
+        
+        <div class="md:w-1/2">
+          <form class="bg-gray-100 p-6 rounded-lg">
+            <h3 class="text-xl font-bold mb-4">Send Us a Message</h3>
+            <div class="mb-4">
+              <label for="name" class="block mb-2">Your Name</label>
+              <input type="text" id="name" class="w-full px-4 py-2 rounded border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500">
+            </div>
+            <div class="mb-4">
+              <label for="email" class="block mb-2">Email </label>
+              <input type="email" id="email" class="w-full px-4 py-2 rounded border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500">
+            </div>
+            <div class="mb-4">
+              <label for="subject" class="block mb-2">Address</label>
+              <input type="text" id="subject" class="w-full px-4 py-2 rounded border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500">
+            </div>
+            <div class="mb-4">
+              <label for="message" class="block mb-2">Message</label>
+              <textarea id="message" rows="4" class="w-full px-4 py-2 rounded border border-gray-300 focus:outline-none focus:ring-2 focus:ring-green-500"></textarea>
+            </div>
+            <button type="submit" class="bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-6 rounded transition">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-green-900 text-white py-8">
+    <div class="container mx-auto px-4">
+      <div class="flex flex-col md:flex-row justify-between">
+        <div class="mb-6 md:mb-0">
+          <div class="flex items-center mb-4">
+            <img src="logo.jpeg" alt="Green Valley Organics logo - simplified green leaf icon" class="mr-2">
+            <span class="font-bold">Green Valley Organics</span>
+          </div>
+          <p>Growing organic produce with care since 2005</p>
+        </div>
+        
+        <div class="grid grid-cols-2 gap-8">
+          <div>
+            <h4 class="font-bold mb-4">Explore</h4>
+            <ul class="space-y-2">
+              <li><a href="#products" class="hover:underline">Products</a></li>
+              <li><a href="#about" class="hover:underline">Our Farm</a></li>
+              <li><a href="#contact" class="hover:underline">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-bold mb-4">Connect</h4>
+            <ul class="space-y-2">
+           <li><a href=" https://www.instagram.com/nouman_mughal_13?igsh=YXM5d3BodjBsdnVo&utm_source=ig_contact_invite" class="hover:underline">Instagram</a></li>
+              <li><a href="https://www.facebook.com/share/17BPDPkDHZ/" class="hover:underline">Facebook</a></li>
+              <li><a href="https://www.tiktok.com/@nouman_mughal_13?_t=ZS-8ymjx0vtm0w&_r=1" class="hover:underline">Tik Tok</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      
+      <div class="border-t border-green-800 mt-8 pt-8 text-sm text-green-300">
+        <div class="flex flex-col md:flex-row justify-between">
+          <p>&copy; 2025 Green Valley Organics. All rights reserved.</p>
+          <div class="flex space-x-4 mt-4 md:mt-0">
+            <a href="#" class="hover:underline">Privacy Policy</a>
+            <a href="#" class="hover:underline">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    document.getElementById('menu-toggle').addEventListener('click', function() {
+      document.getElementById('mobile-menu').classList.toggle('active');
+    });
+    
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        
+        document.getElementById('mobile-menu').classList.remove('active');
+        
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
